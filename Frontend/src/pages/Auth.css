@@ -1,0 +1,115 @@
+/* Page container */
+.auth-container {
+  height: 100vh;
+  width: 100vw;
+  background-color: #0f0f0f;
+  background-color: var(--bg);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+/* Card */
+.auth-card {
+  width: 420px;
+  background-color: #1e1e1e;
+  background-color: var(--card);
+  padding: 2.5rem;
+  border-radius: 14px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6);
+  text-align: center;
+}
+
+/* Headings */
+.auth-title {
+  color: #ffffff;
+  color: var(--text);
+  font-size: 1.7rem;
+  margin-bottom: 0.4rem;
+}
+
+.auth-subtitle,
+.auth-footer {
+  color: #9ca3af;
+  color: var(--muted);
+  font-size: 0.95rem;
+  margin-bottom: 2rem;
+}
+
+/* Form layout */
+.auth-form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+}
+
+/* Inputs */
+.auth-input {
+  width: 100%;
+  max-width: 320px;
+  padding: 14px;
+  background-color: #2a2a2a;
+  border: 1px solid #3a3a3a;
+  border-radius: 8px;
+  color: #ffffff;
+  background-color: var(--input-bg);
+  border: 1px solid var(--border);
+  color: var(--text);
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.auth-input::placeholder {
+  color: #9ca3af;
+}
+
+/* Button */
+.auth-button {
+  width: 100%;
+  max-width: 320px;
+  padding: 14px;
+  background-color: #10a37f;
+  background-color: var(--primary);
+  border: none;
+  border-radius: 8px;
+  color: #ffffff;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 6px;
+  transition: background 0.2s ease;
+}
+
+.auth-button:hover {
+  background-color: #0e8f6f;
+}
+
+/* Footer text */
+.auth-footer {
+  margin-top: 1.4rem;
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
+
+.auth-link {
+  color: #10a37f;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+/* ========================= */
+/* Responsive styles (added) */
+/* ========================= */
+
+@media (max-width: 480px) {
+  .auth-card {
+    width: 90%;
+    padding: 2rem 1.5rem;
+  }
+
+  .auth-title {
+    font-size: 1.4rem;
+  }
+}
